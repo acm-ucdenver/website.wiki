@@ -1,4 +1,4 @@
-Need a place to start? [go here](https://github.com/amc-ucdenver/website/wiki/Technology-Resources)
+Need a place to start? [go here](https://github.com/amc-ucdenver/website/wiki/2.-Technology-Resources)
 
 1. [Project Statement](https://github.com/amc-ucdenver/website/wiki/1.-Project-Statement)
 1. [Technology Resources](https://github.com/amc-ucdenver/website/wiki/2.-Technology-Resources)
