@@ -1,5 +1,5 @@
 {
-   _id (integer): Unique id of the event
+   _id (integer): Unique id of the event`<br />`
    title (string): Name of the event
    sponsors (string[]): List of sponsors for the event
    description (string): Description of the event
