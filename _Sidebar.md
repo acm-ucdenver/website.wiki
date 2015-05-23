@@ -6,3 +6,4 @@
   1. [Job Listing](https://github.com/amc-ucdenver/website/wiki/3.3-Job-Listing)
 1. [Site Layout](https://github.com/amc-ucdenver/website/wiki/4.-Site-Layout)
 1. [Project File Structure](https://github.com/amc-ucdenver/website/wiki/5.-Project-File-Structure)
+1. [Requirements](https://github.com/amc-ucdenver/website/wiki/6.-Requirements)
