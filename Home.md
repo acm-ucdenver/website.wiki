@@ -4,3 +4,4 @@ Need a place to start? [go here](https://github.com/amc-ucdenver/website/wiki/2.
 1. [Technology Resources](https://github.com/amc-ucdenver/website/wiki/2.-Technology-Resources)
 1. [Schematics](https://github.com/amc-ucdenver/website/wiki/3.-Schematics)
   1. [Officer Information](https://github.com/amc-ucdenver/website/wiki/3.1-Officer-Information)
+  1. [Event](https://github.com/amc-ucdenver/website/wiki/3.2-Event)
