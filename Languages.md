@@ -15,4 +15,11 @@ AngularJS is a very useful frontend web development framework that allows for dy
 JSON is a syntax for passing information. We will use this form for passing information between the database and the server and also between the server and the front end. It's very simple but everyone needs to know this.
 * [Here's](http://www.elated.com/articles/json-basics/) all you need to know.
 
-MORE TO COME
+####HTTP Requests
+HTTP is the protocol we will be using to pass information between the server and the front end. It is the basis of a RESTful API. Both server and front end developers need to know the basics.
+* Read through a few of [these](http://www.tutorialspoint.com/http/index.htm) for the basics
+* All the information you will ever need to know is [here](http://www.ntu.edu.sg/home/ehchua/programming/webprogramming/HTTP_Basics.html)
+
+####Node.js/Express/Mongoose/MongoDB
+These are the four technologies we will use for the server. Node.js is a non-blocking javascript execution environment. Express allows for http routing within a node.js program. Mongoose allows node.js programs to easily access MongoDB. MongoDB is the NoSQL database we will use to store all of our data.
+* [Here](http://cwbuecheler.com/web/tutorials/2014/restful-web-app-node-express-mongodb/) is a great tutorial to walk through to find your bearings.
