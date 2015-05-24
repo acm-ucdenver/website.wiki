@@ -8,6 +8,7 @@
   1. [Site Layout](https://github.com/amc-ucdenver/website/wiki/Site-Layout)
   1. [Project File Structure](https://github.com/amc-ucdenver/website/wiki/Project-File-Structure)
 1. Tech Specs
+  1. [REST Calls](https://github.com/amc-ucdenver/website/wiki/REST-Calls)
   1. [Schematics](https://github.com/amc-ucdenver/website/wiki/Schematics)
     1. [Officer Information](https://github.com/amc-ucdenver/website/wiki/Officer-Information)
     1. [Event](https://github.com/amc-ucdenver/website/wiki/Event)
