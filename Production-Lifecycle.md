@@ -1,10 +1,6 @@
 [HOME](https://github.com/amc-ucdenver/website/wiki)
 
-##Scrum
-For our production lifecycle, we are following a scrum framework.
-
-We will be doing 2 week sprints. Unfortunately, we all can't meet every day for a daily scrum so we would like to do a weekly scrum. We may come up with some sort of messaging system that people can post on daily to keep everyone updated without necessarily having to all get together at the same time.
-
+##Scrum Basics
 If you aren't sure what scrum is or how it works, here are the basics, as written by [The Scrum Alliance](https://www.scrumalliance.org/why-scrum)
 
 >The Scrum framework in 30 seconds
@@ -18,3 +14,17 @@ If you aren't sure what scrum is or how it works, here are the basics, as writte
 
 A small note about the wishlist:
 >The individual items are focused on pieces of functionality rather than on backend descriptions of what is happening. They are generally called "User Stories" because they are written from the view of the user (ie "As a user, I want this piece of functionality"). More info on these can be accessed [here](http://www.agilemodeling.com/artifacts/userStory.htm)
+
+##What We Are Doing
+For our production lifecycle, we are following this scrum framework.
+
+We will be doing 2 week sprints. Unfortunately, we all can't meet every day for a daily scrum so we would like to do a weekly scrum. We may come up with some sort of messaging system that people can post on daily to keep everyone updated without necessarily having to all get together at the same time.
+
+In our implementation, our wishlist is located [here](https://github.com/amc-ucdenver/website#boards?repos=36133794). Each issue is a single user story.
+
+An important thing to keep in mind for developers:
+>**For web page developers**, your consumer is the average website user. Your user stories begin with things like "as a student" or "as a community member."
+
+>**For backend developers**, your consumer is the content managers of the site. This means your user stories will begin with things like "as a site admin" or "as an officer."
+
+>**For server developers**, your consumer is the front end and back end developers. So your user stories will begin with things like "As a developer" or "As a web dev." You are creating desired functionality for the rest of the development team.
