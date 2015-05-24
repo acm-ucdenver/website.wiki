@@ -1,13 +1,15 @@
-Need a place to start? [go here](https://github.com/amc-ucdenver/website/wiki/2.-Technology-Resources)
-
-1. [Project Statement](https://github.com/amc-ucdenver/website/wiki/1.-Project-Statement)
-1. [Technology Resources](https://github.com/amc-ucdenver/website/wiki/2.-Technology-Resources)
-1. [Schematics](https://github.com/amc-ucdenver/website/wiki/3.-Schematics)
-  1. [Officer Information](https://github.com/amc-ucdenver/website/wiki/3.1-Officer-Information)
-  1. [Event](https://github.com/amc-ucdenver/website/wiki/3.2-Event)
-  1. [Job Listing](https://github.com/amc-ucdenver/website/wiki/3.3-Job-Listing)
-  1. [Company Listing](https://github.com/amc-ucdenver/website/wiki/3.4-Company-Listing)
-  1. [Event Prototype](https://github.com/amc-ucdenver/website/wiki/3.5-Event-Prototype)
-1. [Site Layout](https://github.com/amc-ucdenver/website/wiki/4.-Site-Layout)
-1. [Project File Structure](https://github.com/amc-ucdenver/website/wiki/5.-Project-File-Structure)
-1. [Requirements](https://github.com/amc-ucdenver/website/wiki/6.-Requirements)
+1. [Getting Started](https://github.com/amc-ucdenver/website/wiki/Getting-Started)
+1. [Project Statement](https://github.com/amc-ucdenver/website/wiki/Project-Statement)
+1. Basics
+  1. [Production Lifecycle](https://github.com/amc-ucdenver/website/wiki/Production-Lifecycle)
+  1. [Technology Resources](https://github.com/amc-ucdenver/website/wiki/Technology-Resources)
+1. Structure
+  1. [Site Layout](https://github.com/amc-ucdenver/website/wiki/Site-Layout)
+  1. [Project File Structure](https://github.com/amc-ucdenver/website/wiki/Project-File-Structure)
+1. Tech Specs
+  1. [Schematics](https://github.com/amc-ucdenver/website/wiki/Schematics)
+    1. [Officer Information](https://github.com/amc-ucdenver/website/wiki/Officer-Information)
+    1. [Event](https://github.com/amc-ucdenver/website/wiki/Event)
+    1. [Job Listing](https://github.com/amc-ucdenver/website/wiki/Job-Listing)
+    1. [Company Listing](https://github.com/amc-ucdenver/website/wiki/Company-Listing)
+    1. [Event Prototype](https://github.com/amc-ucdenver/website/wiki/Event-Prototype)
