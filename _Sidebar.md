@@ -3,6 +3,7 @@
 1. Basics
   1. [Production Lifecycle](https://github.com/amc-ucdenver/website/wiki/Production-Lifecycle)
   1. [Technology Resources](https://github.com/amc-ucdenver/website/wiki/Technology-Resources)
+  1. [Languages](https://github.com/amc-ucdenver/website/wiki/Languages)
 1. Structure
   1. [Site Layout](https://github.com/amc-ucdenver/website/wiki/Site-Layout)
   1. [Project File Structure](https://github.com/amc-ucdenver/website/wiki/Project-File-Structure)
