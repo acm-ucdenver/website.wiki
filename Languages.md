@@ -24,6 +24,10 @@ HTTP is the protocol we will be using to pass information between the server and
 These are the four technologies we will use for the server. Node.js is a non-blocking javascript execution environment. Express allows for http routing within a node.js program. Mongoose allows node.js programs to easily access MongoDB. MongoDB is the NoSQL database we will use to store all of our data.
 * [Here](http://cwbuecheler.com/web/tutorials/2014/restful-web-app-node-express-mongodb/) is a great tutorial to walk through to find your bearings.
 
+####BDD
+If you are interested in how we are doing testing, do some research into BDD.
+* [Some basic info](http://www.codeproject.com/Articles/148043/Say-Hello-To-Behavior-Driven-Development-BDD-Part) from the people at Code Project.
+
 ####Protractor
 Protractor is a testing environment for AngularJS. It fully automates all testing. Any testers should know this front and back.
 * For a basic rundown, go [here](http://product.moveline.com/testing-angular-apps-end-to-end-with-protractor.html)
