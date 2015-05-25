@@ -6,7 +6,8 @@ Database collection name: 'articles'
 ```
 {
     "title": "Event Name",
-    "eventDate": Date,
+    "startDate": Date,
+    "endDate": Date,
     "description": "Description of event",
     "location": "Location of event"
     "rsvp": boolean,
@@ -20,7 +21,8 @@ Database collection name: 'articles'
 
 ####Details
 * title: The title of the event
-* eventDate: The date the event will take/took place (This should include time as well if the date format is correct. Adjustments can be made if it doesn't)
+* startDate: The date the event will take/took place (This should include time as well if the date format is correct. Adjustments can be made if it doesn't)
+* endDate: When the event will end
 * description: A short description of the event
 * location: Specific address the event will take place
 * rsvp: Whether RSVPs are necessary
