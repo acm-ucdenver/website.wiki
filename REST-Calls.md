@@ -55,3 +55,29 @@ DELETE /article/{article-id}
 ```
 Deletes the article linked to the specified id
 
+###Jobs
+```
+GET /job/
+```
+Get's an array of all jobs in the database.
+
+```
+GET /job/{job-id}
+```
+Returns the details of job posting linked to the specified id
+
+```
+POST /job/
+```
+Creates a new job posting on the server
+
+```
+PUSH /job/{job}
+```
+Updates an already existing job posting.
+
+```
+DELETE /job/{job-id}
+```
+Deletes job posting linked to the specified id
+
