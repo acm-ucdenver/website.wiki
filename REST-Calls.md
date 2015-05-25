@@ -132,3 +132,29 @@ Update an already existing event prototype.
 *DELETE /event_proto/{event_proto-id}
 ```
 Delete an already existing event prototype.
+
+###Company Contributors
+```
+*GET /company/
+```
+Returns an array of all companies in the database
+
+```
+*GET /company/{company-id}
+```
+Returns a single company linked to the specified id
+
+```
+*POST /company/
+```
+Create a new company.
+
+```
+*PUSH /company/{company-id}
+```
+Update an already existing company.
+
+```
+*DELETE /company/{company-id}
+```
+Delete an already existing company.
