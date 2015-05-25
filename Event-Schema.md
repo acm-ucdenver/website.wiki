@@ -1,7 +1,7 @@
-##Article/Announcement
+##Events
 
 
-Database collection name: 'articles'
+Database collection name: 'events'
 
 ```
 {
