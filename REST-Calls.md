@@ -81,3 +81,54 @@ Updates an already existing job posting.
 ```
 Deletes job posting linked to the specified id
 
+###Officer
+```
+*GET /officer/
+```
+Returns an array of all officers in the database
+
+```
+*GET /officer/{officer-id}
+```
+Returns a single officer linked to the specified id
+
+```
+*POST /officer/
+```
+Create a new officer.
+
+```
+*PUSH /officer/{officer-id}
+```
+Update an already existing officer.
+
+```
+*DELETE /officer/{officer-id}
+```
+Delete an already existing officer.
+
+###Event Prototype
+```
+*GET /event_proto/
+```
+Returns an array of all event prototypes in the database
+
+```
+*GET /event_proto/{event_proto-id}
+```
+Returns a single event prototype linked to the specified id
+
+```
+*POST /event_proto/
+```
+Create a new event prototype.
+
+```
+*PUSH /event_proto/{event_proto-id}
+```
+Update an already existing event prototype.
+
+```
+*DELETE /event_proto/{event_proto-id}
+```
+Delete an already existing event prototype.
