@@ -28,6 +28,7 @@ what to do:
 
 some learning sites
 
+* https://thinkster.io/mean-stack-tutorial/#adding-authentication-via-passport/ - basically everything we are talking about doing
 * http://www.w3schools.com/ - reference for all things webdev
 * http://www.codecademy.com/ - html/css, javascript, angular.js
 * https://github.com/workshopper/learnyounode - great command line tutorial for node.js (not necessary for angular development)
