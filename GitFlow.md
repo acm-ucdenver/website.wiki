@@ -1,6 +1,6 @@
 ##GitFlow
 
-For our workflow in git, we will be using GitFlow. I am going to try and break it down into the basics but to really understand git in general and GitFlow specifically, go [here](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow)
+For our workflow in git, we will be using GitFlow. I am going to try and break it down into the basics but to really understand git in general and GitFlow specifically, go [here](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow)
 
 Also, if you're nervous about using git command line and don't want to learn (which you should), you can get Atlassian's SourceTree for a great Git UI. In fact, you may want to get it anyway for some of it's other useful functionality while you learn the git command line.
 
