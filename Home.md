@@ -15,5 +15,6 @@
     1. [Officer Information](https://github.com/amc-ucdenver/website/wiki/Officer-Information)
     1. [Event](https://github.com/amc-ucdenver/website/wiki/Event)
     1. [Job Listing](https://github.com/amc-ucdenver/website/wiki/Job-Listing)
+    1. [Article/Announcement](https://github.com/amc-ucdenver/website/wiki/Article-Announcement)
     1. [Company Listing](https://github.com/amc-ucdenver/website/wiki/Company-Listing)
     1. [Event Prototype](https://github.com/amc-ucdenver/website/wiki/Event-Prototype)
