@@ -21,7 +21,7 @@ what to install locally on your computer:
 
 1. install node.js: https://nodejs.org/
 2. install mongoDb: https://www.mongodb.org/
-3. install protractor: https://angular.github.io/protractor/
+_3. install protractor: https://angular.github.io/protractor/_
 4. clone this repository
 
 what to do:
