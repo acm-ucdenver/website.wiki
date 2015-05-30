@@ -7,6 +7,8 @@ the MEAN stack: MongoDB, Express, Angular, Node:
 * http://expressjs.com/ - popular node.js web app framework
 * https://www.mongodb.org/ - object-relational database platform built on node.js
 * https://angularjs.org/ - javascript library designed by google that works with html to build dynamic websites
+_we are still determining our testing framework_
+* https://cucumber.io/ - testing framework using the gherkin language
 * https://angular.github.io/protractor/ - testing framework built on selenium and jasmine, designed by google to work with angular websites
 
 other useful technologies:
