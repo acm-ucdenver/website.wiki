@@ -18,9 +18,14 @@ A Quick Statement of Purpose
 Stipulation for the Selection of our Project's Technologies
 
 For any technologies chosen, we expect them to fulfill the following as best as possible:
+
 1. it should be a modern technology,
+
 2. it should be in active development,
+
 3. it should be supported by an active community of users,
+
 4. we aim to use only one technology per aspect of our platform when possible.
+
 
 ##the project is managed by the group on our [https://acmucdenver.slack.com/](Slack) page (requires a Slack account to view)
