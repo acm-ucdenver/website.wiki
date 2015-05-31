@@ -28,4 +28,4 @@ For any technologies chosen, we expect them to fulfill the following as best as 
 4. we aim to use only one technology per aspect of our platform when possible.
 
 
-##the project is managed by the group on our [https://acmucdenver.slack.com/](Slack) page (requires a Slack account to view)
+##the project is managed by the group on our [Slack](https://acmucdenver.slack.com/) page (requires a Slack account to view)
