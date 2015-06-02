@@ -1,6 +1,7 @@
-###Project Languages
+#Project Languages
 One of the benefits of using the MEAN stack is that the entire project ends up all being built with javascript. Having said that, if you have never used javascript, the idea can be intimidating. Never fear. There are tons of great tutorials out there for learning js. On top of that, there are some libraries/technologies we will be using that have their own standards and syntax to worry about. Here is a list of them all and some tutorials that (at least look like they) cover the basics.
 
+##Coding
 ####JavaScript
 Javascript is the language that every piece of the MEAN stack uses. You need to get to know this. It's fairly straight forward so it shouldn't take too long to learn.
 * Mozilla has one [here](https://developer.mozilla.org/en-US/Learn/Getting_started_with_the_web/JavaScript_basics). It covers the very basics.
@@ -24,6 +25,8 @@ HTTP is the protocol we will be using to pass information between the server and
 These are the four technologies we will use for the server. Node.js is a non-blocking javascript execution environment. Express allows for http routing within a node.js program. Mongoose allows node.js programs to easily access MongoDB. MongoDB is the NoSQL database we will use to store all of our data.
 * [Here](http://cwbuecheler.com/web/tutorials/2014/restful-web-app-node-express-mongodb/) is a great tutorial to walk through to find your bearings.
 
+##Testing
+
 ####BDD
 If you are interested in how we are doing testing, do some research into BDD.
 * [Some basic info](http://www.codeproject.com/Articles/148043/Say-Hello-To-Behavior-Driven-Development-BDD-Part) from the people at Code Project.
@@ -32,3 +35,10 @@ If you are interested in how we are doing testing, do some research into BDD.
 ####Protractor
 Protractor is a testing environment for AngularJS. It fully automates all testing. Any testers should know this front and back.
 * For a basic rundown, go [here](http://product.moveline.com/testing-angular-apps-end-to-end-with-protractor.html)
+
+####Karma
+Karma is the unit testing environment we will be using.
+
+####Mocha
+Mocha is the test framework that runs in both Karma and Protractor.
+
