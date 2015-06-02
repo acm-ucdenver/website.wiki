@@ -30,7 +30,6 @@ These are the four technologies we will use for the server. Node.js is a non-blo
 ####BDD
 If you are interested in how we are doing testing, do some research into BDD.
 * [Some basic info](http://www.codeproject.com/Articles/148043/Say-Hello-To-Behavior-Driven-Development-BDD-Part) from the people at Code Project.
-* Here is a great [tutorial](http://custardbelly.com/blog/blog-posts/2014/01/08/bdd-in-js-cucumberjs/) on Cucumber/Gherkin.
 
 ####Protractor
 Protractor is a testing environment for AngularJS. It fully automates all testing. Any testers should know this front and back.
