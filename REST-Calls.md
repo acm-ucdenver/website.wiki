@@ -83,17 +83,17 @@ Deletes job posting linked to the specified id
 
 ###Officer
 ```
-*GET /officers
+GET /officers
 ```
 Returns an array of all officers in the database
 
 ```
-*GET /officers/{officer-id}
+GET /officers/{officer-id}
 ```
 Returns a single officer linked to the specified id
 
 ```
-*POST /officers
+POST /officers
 ```
 Create a new officer.
 
@@ -103,7 +103,7 @@ Create a new officer.
 Update an already existing officer.
 
 ```
-*DELETE /officers/{officer-id}
+DELETE /officers/{officer-id}
 ```
 Delete an already existing officer.
 
