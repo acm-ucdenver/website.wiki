@@ -5,156 +5,156 @@ These are the different calls you will be able to call to the server and the fun
 
 ###Events
 ```
-*GET /event/
+*GET /events
 ```
 Returns an array of all events in the database
 
 ```
-*GET /event/{event-id}
+*GET /events/{event-id}
 ```
 Returns a single event linked to the specified id
 
 ```
-*POST /event/
+*POST /events
 ```
 Create a new event.
 
 ```
-*PUSH /event/{event-id}
+*PUSH /events/{event-id}
 ```
 Update an already existing event.
 
 ```
-*DELETE /event/{event-id}
+*DELETE /events/{event-id}
 ```
 Delete an already existing event.
 
 ###Articles/Announcements
 ```
-*GET /article/
+*GET /articles
 ```
 Get's an array of all articles in the database.
 
 ```
-*GET /article/{article-id}
+*GET /articles/{article-id}
 ```
 Returns the details of an article linked to the specified id
 
 ```
-*POST /article/
+*POST /articles
 ```
 Creates a new article on the server
 
 ```
-*PUSH /article/{article-id}
+*PUSH /articles/{article-id}
 ```
 Updates an already existing article.
 
 ```
-*DELETE /article/{article-id}
+*DELETE /articles/{article-id}
 ```
 Deletes the article linked to the specified id
 
 ###Jobs
 ```
-*GET /job/
+*GET /jobs
 ```
 Get's an array of all jobs in the database.
 
 ```
-*GET /job/{job-id}
+*GET /jobs/{job-id}
 ```
 Returns the details of job posting linked to the specified id
 
 ```
-*POST /job/
+*POST /jobs/
 ```
 Creates a new job posting on the server
 
 ```
-*PUSH /job/{job}
+*PUSH /jobs/{job}
 ```
 Updates an already existing job posting.
 
 ```
-*DELETE /job/{job-id}
+*DELETE /jobs/{job-id}
 ```
 Deletes job posting linked to the specified id
 
 ###Officer
 ```
-*GET /officer/
+*GET /officers
 ```
 Returns an array of all officers in the database
 
 ```
-*GET /officer/{officer-id}
+*GET /officers/{officer-id}
 ```
 Returns a single officer linked to the specified id
 
 ```
-*POST /officer/
+*POST /officers
 ```
 Create a new officer.
 
 ```
-*PUSH /officer/{officer-id}
+*PUSH /officers/{officer-id}
 ```
 Update an already existing officer.
 
 ```
-*DELETE /officer/{officer-id}
+*DELETE /officers/{officer-id}
 ```
 Delete an already existing officer.
 
 ###Event Prototype
 ```
-*GET /event_proto/
+*GET /event_protos
 ```
 Returns an array of all event prototypes in the database
 
 ```
-*GET /event_proto/{event_proto-id}
+*GET /event_protos/{event_proto-id}
 ```
 Returns a single event prototype linked to the specified id
 
 ```
-*POST /event_proto/
+*POST /event_protos
 ```
 Create a new event prototype.
 
 ```
-*PUSH /event_proto/{event_proto-id}
+*PUSH /event_protos/{event_proto-id}
 ```
 Update an already existing event prototype.
 
 ```
-*DELETE /event_proto/{event_proto-id}
+*DELETE /event_protos/{event_proto-id}
 ```
 Delete an already existing event prototype.
 
 ###Company Contributors
 ```
-*GET /company/
+*GET /companies
 ```
 Returns an array of all companies in the database
 
 ```
-*GET /company/{company-id}
+*GET /companies/{company-id}
 ```
 Returns a single company linked to the specified id
 
 ```
-*POST /company/
+*POST /companies
 ```
 Create a new company.
 
 ```
-*PUSH /company/{company-id}
+*PUSH /companies/{company-id}
 ```
 Update an already existing company.
 
 ```
-*DELETE /company/{company-id}
+*DELETE /companies/{company-id}
 ```
 Delete an already existing company.
