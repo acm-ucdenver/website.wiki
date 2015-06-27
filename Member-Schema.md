@@ -4,7 +4,7 @@ The member list can be accessed from the 'members' collection.
 {
   "email": "email@address.com",
   "name": "Real Name",
-  "email verified": Date()
+  "email_verified": Date()
 }
 ```
 
