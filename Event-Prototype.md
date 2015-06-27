@@ -3,7 +3,7 @@ database collection name: 'prototypes'
 ```
 {
   event: "prototype name",
-  image: "image url",
+  img: "image url",
   description: "event description",
   activities: [ 
     { name: "mock interviews" },
@@ -13,8 +13,7 @@ database collection name: 'prototypes'
     { name: "catering" },
     { name: "travel" }
   ], 
-  cost: 123456.78,
-  img: "image address"
+  cost: 123456.78
 }
 ```
 
